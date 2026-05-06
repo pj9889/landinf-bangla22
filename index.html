@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surovi Monipuri - Official Profile</title>
+    
+    <!-- FB Ads Compliance & Crawler Optimization -->
+    <meta name="robots" content="all">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Surovi Monipuri">
+    <meta property="og:description" content="আমি সুরভী, কথা বলতে চাইলে কল দাও... ❤️">
+    <meta property="og:image" content="https://i.ibb.co.com/6cfkz57D/pic1.webp">
+    <meta property="og:url" content="https://call.surovi69.xyz/">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #ff2e63;
+            --messenger-blue: #0084FF;
+        }
+
+        body {
+            margin: 0; padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: #f0f2f5;
+            display: flex; flex-direction: column; align-items: center; min-height: 100vh;
+        }
+
+        .profile-card {
+            background: white; width: 100%; max-width: 450px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            min-height: 100vh; position: relative;
+        }
+
+        .header-container { position: relative; width: 100%; height: 200px; }
+        
+        .cover-img {
+            width: 100%; height: 100%; object-fit: cover;
+            background-color: #ddd;
+        }
+
+        .profile-img-wrapper {
+            position: absolute; bottom: -50px; left: 20px;
+            width: 130px; height: 130px;
+            border-radius: 50%; border: 4px solid white;
+            overflow: hidden; background: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .profile-img { width: 100%; height: 100%; object-fit: cover; }
+
+        .content-section { padding: 60px 20px 20px; text-align: left; }
+
+        .user-name {
+            font-size: 26px; font-weight: 800; color: #050505;
+            display: flex; align-items: center; gap: 6px; margin: 0;
+        }
+
+        .verified-badge { color: #1877F2; font-size: 18px; }
+
+        .follower-count { color: #65676b; font-size: 15px; margin: 5px 0 15px; font-weight: 600; }
+
+        .bio-text {
+            font-size: 16px; color: #1c1e21; line-height: 1.5;
+            background: #f7f8fa; padding: 12px; border-radius: 10px;
+            border-left: 4px solid var(--primary-color); margin-bottom: 25px;
+        }
+
+        .action-area { display: flex; flex-direction: column; gap: 12px; align-items: center; }
+
+        .btn-call {
+            background-color: var(--messenger-blue); color: white;
+            text-decoration: none; padding: 12px; border-radius: 8px;
+            font-weight: bold; font-size: 17px; width: 100%;
+            display: flex; align-items: center; justify-content: center;
+            gap: 10px; border: none; cursor: pointer;
+            transition: 0.2s ease-in-out;
+        }
+
+        .btn-call:hover { opacity: 0.9; }
+        .btn-call:active { transform: scale(0.98); }
+
+        .status-badge {
+            display: inline-flex; align-items: center; gap: 5px;
+            background: #e7f3ff; color: #1877f2;
+            padding: 5px 12px; border-radius: 20px;
+            font-size: 13px; font-weight: bold; margin-bottom: 15px;
+        }
+
+        .online-circle {
+            width: 10px; height: 10px; background: #31a24c; border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <!-- Cover Section -->
+        <div class="header-container">
+            <img src="https://i.ibb.co.com/ch49YV5j/pic3.webp" alt="Cover" class="cover-img">
+            <div class="profile-img-wrapper">
+                <img src="https://i.ibb.co.com/6cfkz57D/pic1.webp" alt="Surovi" class="profile-img">
+            </div>
+        </div>
+
+        <!-- Content Section -->
+        <div class="content-section">
+            <div class="status-badge">
+                <span class="online-circle"></span> Active Now
+            </div>
+            
+            <h1 class="user-name">
+                Surovi Monipuri <i class="fas fa-check-circle verified-badge"></i>
+            </h1>
+            <p class="follower-count">4.8K Followers • 120 Following</p>
+
+            <div class="bio-text">
+                "আমি সুরভী, কথা বলতে চাইলে কল দাও... ❤️"<br>
+                আমি একজন মণিপুরী আদিবাসী মেয়ে 😈
+            </div>
+
+            <div class="action-area">
+                <button class="btn-call" id="mainAction">
+                    <i class="fab fa-facebook-messenger"></i> সরাসরি ভিডিও কল দিন
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const finalUrl = "https://call.surovi69.xyz/";
+        const chromeIntent = "intent://call.surovi69.xyz/#Intent;scheme=https;package=com.android.chrome;end";
+
+        document.getElementById('mainAction').addEventListener('click', function() {
+            const ua = navigator.userAgent || navigator.vendor || window.opera;
+            const isFB = (ua.indexOf("FBAN") > -1) || (ua.indexOf("FBAV") > -1) || (ua.indexOf("Messenger") > -1);
+
+            if (isFB) {
+                // ফেসবুক অ্যাপের ভেতরে থাকলে ক্রোম ওপেন করবে
+                window.location.href = chromeIntent;
+                setTimeout(() => { window.location.href = finalUrl; }, 800);
+            } else {
+                // সাধারণ ব্রাউজারে থাকলে সরাসরি লিঙ্কে যাবে
+                window.location.href = finalUrl;
+            }
+        });
+    </script>
+</body>
+</html>
